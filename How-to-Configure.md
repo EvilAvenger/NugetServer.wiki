@@ -1,10 +1,10 @@
-Configure NuGet Sources
+# Configure NuGet Sources
 
 Find the NuGet.config file located under C:\Program Files (x86)\NuGet\Config (For new versions, starting from VS 2017 and Nuget 4)
 
-1. Add to "packageSources" <add key="ExchangeNugetServerPackages" value="http://exchangenugetserver.azurewebsites.net/api/v2/package" />
-2. Add to "packageSourceCredentials" new section named "ExchangeNugetServerPackages"
-3. Add the key to this section   <add key="anythingyouwanthere" value="yoursecurekey" />
+1 Add to "packageSources" <add key="ExchangeNugetServerPackages" value="http://exchangenugetserver.azurewebsites.net/api/v2/package" />
+2 Add to "packageSourceCredentials" new section named "ExchangeNugetServerPackages"
+3 Add the key to this section   <add key="anythingyouwanthere" value="yoursecurekey" />
 
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
