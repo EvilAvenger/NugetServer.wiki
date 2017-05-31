@@ -13,7 +13,7 @@ Find the NuGet.config file located under C:\Program Files (x86)\NuGet\Config (Fo
     <configuration>
     <packageSources>
         <add key="Microsoft Visual Studio Offline Packages" value="C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\"/>
-        <add key="ExchangeNugetServerPackages" value="http://exchangenugetserver.azurewebsites.net/api/v2/package" />
+        <add key="ExchangeNugetServerPackages" value="http://exchangenugetserver.azurewebsites.net/nuget" />
     </packageSources>
         <packageSourceCredentials>
         <ExchangeNugetServerPackages>
