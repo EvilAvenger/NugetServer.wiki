@@ -22,5 +22,7 @@ Find the NuGet.config file located under C:\Program Files (x86)\NuGet\Config (Fo
     </packageSourceCredentials>
     </configuration>
 
+### Push package
+nuget.exe push -Source {NuGet package source URL} -ApiKey key {your_package}.nupkg
 
 
