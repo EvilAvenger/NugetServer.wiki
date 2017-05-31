@@ -6,17 +6,18 @@ Find the NuGet.config file located under C:\Program Files (x86)\NuGet\Config (Fo
 2. Add to "packageSourceCredentials" new section named "ExchangeNugetServerPackages"
 3. Add the key to this section   <add key="anythingyouwanthere" value="yoursecurekey" />
 
-<?xml version="1.0" encoding="utf-8"?>
-<configuration>
-  <packageSources>
-    <add key="Microsoft Visual Studio Offline Packages" value="C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\"/>
-      <add key="ExchangeNugetServerPackages" value="http://exchangenugetserver.azurewebsites.net/api/v2/package" />
-  </packageSources>
-    <packageSourceCredentials>
-    <ExchangeNugetServerPackages>
-      <add key="anythingyouwanthere" value="yoursecurekey" />
-    </ExchangeNugetServerPackages>
-  </packageSourceCredentials>
-</configuration>
+    <?xml version="1.0" encoding="utf-8"?>
+    <configuration>
+    <packageSources>
+        <add key="Microsoft Visual Studio Offline Packages" value="C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\"/>
+        <add key="ExchangeNugetServerPackages" value="http://exchangenugetserver.azurewebsites.net/api/v2/package" />
+    </packageSources>
+        <packageSourceCredentials>
+        <ExchangeNugetServerPackages>
+        <add key="anythingyouwanthere" value="yoursecurekey" />
+        </ExchangeNugetServerPackages>
+    </packageSourceCredentials>
+    </configuration>
+
 
 
