@@ -1,5 +1,7 @@
 # Configure NuGet Sources
 
+http://nugetserver.net/
+
 Find the NuGet.config file located under C:\Program Files (x86)\NuGet\Config (For new versions, starting from VS 2017 and Nuget 4)
 
 1 Add to "packageSources" <add key="ExchangeNugetServerPackages" value="http://exchangenugetserver.azurewebsites.net/api/v2/package" />
